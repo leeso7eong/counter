@@ -220,6 +220,12 @@
       e.stopPropagation();
       updateCount(0);
     });
+        // 오프라인 동작을 위한 서비스 워커 등록
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
   </script>
 </body>
 </html>
