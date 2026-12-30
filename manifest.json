@@ -1,0 +1,8 @@
+{
+  "name": "카운터",
+  "short_name": "카운터",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
