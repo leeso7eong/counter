@@ -1,5 +1,5 @@
-const CACHE_NAME = 'counter-v1';
-const FILES_TO_CACHE = ['./', './index.html'];
+const CACHE_NAME = 'counter-v3';
+const FILES_TO_CACHE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 // 설치 시 파일 캐시
 self.addEventListener('install', (event) => {
